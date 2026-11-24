@@ -20,6 +20,8 @@ Python, Git & GitHub, AI agent development, APIs and automation.
 
 Take a look at my [AI Career Portfolio](https://github.com/a20647376-cpu/ai-career-portfolio) to follow my journey.
 
+🌐 Visit my live portfolio website: [sassui-irfan.netlify.app](https://sassui-irfan.netlify.app/)
+
 ## 🎯 Career goal
 
 To grow into an AI solutions development role and contribute to international technology teams.
