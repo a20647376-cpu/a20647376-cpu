@@ -16,6 +16,14 @@ My goal is to build practical AI-powered solutions that solve real-world problem
 
 Python, Git & GitHub, AI agent development, APIs and automation.
 
+## 🏅 Certifications
+
+🔹 **Essential Generative AI Certification (Cohort 4)**: Kaabil × AI For All University (Oct 2026)
+
+🔹 **AI Fundamentals**: authorized by Google, offered through Coursera (Nov 2026) · [Verify](https://coursera.org/verify/RTY59IYC5DPL)
+
+🔹 **AI for Content Creation**: authorized by Google, offered through Coursera (Nov 2026) · [Verify](https://coursera.org/verify/SZP5C3A8L6E4)
+
 ## 📂 My portfolio
 
 Take a look at my [AI Career Portfolio](https://github.com/a20647376-cpu/ai-career-portfolio) to follow my journey.
